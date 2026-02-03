@@ -5,8 +5,12 @@
 - Feature Used: NO₂ (Nitrogen Dioxide)
 
 ## Dataset
-The dataset used for this assignment is the *India Air Quality Data* obtained from Kaggle.  
-The NO₂ concentration values were extracted and used for further analysis.
+The dataset used for this assignment is the *India Air Quality Data* obtained from Kaggle.
+
+Dataset link:  
+https://www.kaggle.com/datasets/shrutibhargava94/india-air-quality-data
+
+The NO₂ concentration values were extracted from the dataset and used for further analysis.
 
 ## Methodology
 A roll-number-dependent nonlinear transformation was applied to the original NO₂ values:
